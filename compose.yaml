@@ -1,4 +1,4 @@
-name: xuzhe-50-coffee-dilution
+name: cupping-refractometer-schedule
 services:
   frontend:
     build: .
